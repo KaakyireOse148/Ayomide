@@ -1,0 +1,52 @@
+body{
+     font-family: "Orbitron", sans-serif;
+    background:linear-gradient(to right,  #BDB661, #A36A47);
+
+}
+
+#main-content{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.content{
+    flex-direction: column;
+    margin-left: 50px;
+
+}
+
+.sub-content{
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+    
+
+.list-item{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+.button{
+    width: 150px;
+    height: 60px;
+    margin-right: auto;
+    display: block;
+    font-weight: bold;
+     font-family: "Orbitron", sans-serif;
+    font-size: 20px;
+    border-radius: 25px;
+    background-color: #A7705E;
+    text-align: center;
+}
+.img{
+    width: 500px;
+    height: 600px;
+    border-radius: 10px; 
+
+}

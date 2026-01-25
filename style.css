@@ -1,0 +1,50 @@
+#main{
+    font-family: "Orbitron", sans-serif;
+    display: flex;
+    justify-content: space-around;
+}
+#mide-image{
+    width: 500px;
+    height: 600px;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+.alt{
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    margin-top: 150px;
+}
+
+.content{
+    font-weight: bolder;
+    font-size: 50px;
+    margin-left: 100px;
+}
+.sub-content{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-left: 100px;
+    text-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+body{
+    background:linear-gradient(to right, #BDB661, #A36A47);
+
+}
+.button{
+    width: 200px;
+    height: 60px;
+    margin-left: auto;
+    display: block;
+    font-weight: bold;
+     font-family: "Orbitron", sans-serif;
+    font-size: 25px;
+    border-radius: 10px;
+    background-color: #A7705E;
+    text-align: center;
+    
+
+}
+
